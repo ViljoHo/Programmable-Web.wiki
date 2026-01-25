@@ -60,7 +60,13 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: This API provides functionality for locating and reporting various types of issues for both general users and organizations responsible for handling them. Anyone can use the API to access information about recent issue reports, including the issue category, description, location, time of observation, status, and an optional image.
+
+The API supports different user roles: a basic user role and an organization role with higher privileges. Basic users can submit new issue reports, leave comments, and vote on existing issues. The voting feature serves as an indicator for responsible organizations to help prioritize which issues should be addressed first.
+
+Users representing responsible organizations can update existing reports, for example by marking an issue as resolved.
+
+This API could be integrated as part of a larger organization’s website or service, such as a city’s official website. For example, an organization’s site could include a dedicated “Report an Issue” page that utilizes this API alongside other content.
 
 ---
 
