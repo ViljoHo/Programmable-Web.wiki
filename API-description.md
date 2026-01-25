@@ -62,6 +62,9 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: *Write your description here*
 
+Resource relation diagram:
+![Resource Relation Diagram](uploads\ResourceRelationDiagram.png)
+
 ---
 
 
