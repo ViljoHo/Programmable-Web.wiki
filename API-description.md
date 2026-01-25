@@ -107,7 +107,9 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+A possible client for our API could be any city that does not yet have a problem reporting system implemented on their website or possibly a mobile app for more convenient user access.
+
+The front-end would have a sign-in form that uses our API, and a form for users to fill with information required for a problem report. When the user submits the form, the information is sent to the API and stored into a database. The front-end would then allow users to view submitted reports as a list or on a map by fetching them from the API. Users can comment on submitted reports, and also upvote reports they consider to be critical. Reports with a higher amount of votes will be prioritized by the city for fixing. The upvoting action is another call to our API, as is the action of marking a problem as being fixed, which requires admin access.
 
 
 
