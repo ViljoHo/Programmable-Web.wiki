@@ -128,10 +128,15 @@ The purpose of this task is to get more familiar with what an API is. This will 
 </details>
 
 ---
+API link: https://wiki.open311.org/GeoReport_v2/
 
+The GeoReport API v2 allows viewing and reporting issues which government entities like cities are responsible for addressing. The API consists of two main kinds of resources: services and service requests, but some servers that can’t generate a realtime service request may also rely on a token resource. In total there are six methods used to interact with these resources: GET services, GET a service definition (a specific service_code id), POST a request, GET requests, GET a request (a specific service_request_id). In other words, clients can make service requests and read other service requests. 
 
+According to the wiki: "The Open311 API is a RESTful service". The API uses HTTP requests and each type of data is accessed through distinct endpoints. It also doesn't really use hypermedia. This is why we classify it as CRUD REST.
 
-:pencil2: *Write your text here*
+Client link: https://palautteet.hel.fi/
+
+In the feedback reporting system of Helsinki, users can send feedback, suggestions or questions about the city's activities or services. The system uses the API to store and retrieve the saved feedback data from the database. This data includes geographic location information that is used to show issues on the website’s map.
 
 ---
 
