@@ -164,8 +164,8 @@ In the feedback reporting system of Helsinki, users can send feedback, suggestio
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Writing report|Kasperi Ervasti|6h|
+|Writing report|Viljo Holma|6h| 
+|Writing report|Kimmo Leukkunen|4.75h| 
+|Writing report|Heikku Sulin|1h| 
 |||| 
