@@ -89,7 +89,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+The API allows users to report issues, such as potholes or infrastructure damage, by creating reports. Each report is directly linked to the user who submitted it and is categorized by a specific report type to define the nature of the problem. Other participants can interact with these submissions through comments linked to the user, or by providing upvotes to a report to signal its importance or validity.
 
 Resource relation diagram:
 
