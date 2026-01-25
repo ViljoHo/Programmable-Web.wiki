@@ -92,7 +92,8 @@ This section is important because it outlines the concepts that you will later i
 :pencil2: *Write your text here and draw the diagram*
 
 Resource relation diagram:
-![Resource Relation Diagram](https://github.com/user-attachments/assets/ResourceRelationDiagram)
+
+<img width="491" height="238" alt="ResourceRelationDiagram" src="https://github.com/user-attachments/assets/82c302d0-bf47-4544-ad38-fe3595122658" />
 
 ---
 
