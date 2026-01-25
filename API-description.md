@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: This API provides functionality for locating and reporting various types of issues for both general users and organizations responsible for handling them. Anyone can use the API to access information about recent issue reports, including the issue category, description, location, time of observation, status, and an optional image.
+ This API provides functionality for locating and reporting various types of issues for both general users and organizations responsible for handling them. Anyone can use the API to access information about recent issue reports, including the issue category, description, location, time of observation, status, and an optional image.
 
 The API supports different user roles: a basic user role and an organization role with higher privileges. Basic users can submit new issue reports, leave comments, and vote on existing issues. The voting feature serves as an indicator for responsible organizations to help prioritize which issues should be addressed first.
 
@@ -156,7 +156,7 @@ In the feedback reporting system of Helsinki, users can send feedback, suggestio
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+ChatGPT was used to translate the text from Finnish to English.
 
 ---
 
@@ -167,5 +167,5 @@ In the feedback reporting system of Helsinki, users can send feedback, suggestio
 |Writing report|Kasperi Ervasti|6h|
 |Writing report|Viljo Holma|6h| 
 |Writing report|Kimmo Leukkunen|4.75h| 
-|Writing report|Heikku Sulin|1h| 
+|Writing report|Heikki Sulin|1h| 
 |||| 
