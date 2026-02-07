@@ -168,4 +168,3 @@ ChatGPT was used to translate the text from Finnish to English.
 |Writing report|Viljo Holma|6h| 
 |Writing report|Kimmo Leukkunen|4.75h| 
 |Writing report|Heikki Sulin|1h| 
-|||| 
