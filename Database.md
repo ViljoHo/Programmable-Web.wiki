@@ -132,8 +132,7 @@ API keys for users.
 |key|String|Max 32 chars|Hashed API key|Unique, Not Null||
 |admin|Boolean|||Default False||
 
-<img width="1035" height="699" alt="pwp-db-relations" src="https://github.com/user-attachments/assets/45b51cc2-07e7-4e47-9dbb-d659aded176e" />
-
+:pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---
 
@@ -175,7 +174,7 @@ API keys for users.
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+Small code snippets using ChatGPT and Gemini. ChatGPT was also used to assist creating markdown database tables for this documentation.
 
 ---
 
@@ -183,6 +182,9 @@ API keys for users.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Implementing database|Kasperi Ervasti|3h|
-||Viljo Holma|| 
 |Implementing database|Kimmo Leukkunen|3h| 
-|Implementing database|Heikki Sulin|3h| 
+|Implementing database|Heikki Sulin|3h|
+|Writing documentation|Viljo Holma|3h|
+|Writing documentation|Kasperi Ervasti|3h|
+|Writing documentation|Kimmo Leukkunen|3h| 
+|Writing documentation|Heikki Sulin|3h|
