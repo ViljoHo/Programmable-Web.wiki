@@ -175,8 +175,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 # Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Implementing database|Kasperi Ervasti|3h|
+||Viljo Holma|| 
+|Implementing database|Kimmo Leukkunen|3h| 
+|Implementing database|Heikki Sulin|3h| 

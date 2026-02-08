@@ -1,6 +1,6 @@
 |**Programmable Web Project** <br/>   *Spring 2026*||
 |:--------------------------------------: |:----                      
-|**Project title** |     |                       
+|**Project title** |IssueAPI|                       
 |Author 1 name|Viljo Holma|                 
 |Author 2 name|Kasperi Ervasti|                
 |Author 3 name|Kimmo Leukkunen|                   
