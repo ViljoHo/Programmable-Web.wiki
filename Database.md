@@ -79,12 +79,52 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 
+### User
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|Integer|||Primary Key, Auto-increment|Reports, Comments, Upvotes|
+|name|String|Non-empty, max 32 chars|Username|Unique, Not Null||
+
+### ReportType
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Integer|||Primary Key, Auto-increment|Reports|
+|name|String|Non-empty, max 32 chars|Report type|Unique, Not Null||
+|description|String|Max 128 chars||Optional||
+
+### Report
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Integer|||Primary Key, Auto-increment|Comments, Upvotes|
+|timestamp|DateTime|UTC timestamp|When the report was created|Not Null, Default current time||
+|user_id|Integer|Foreign Key to User|Report submitter|Nullable|Foreign Key to User|
+|type|Integer|Foreign Key to ReportType|Report type|Nullable|Foreign Key to ReportType|
+|description|String|Non-empty, max 128 chars||Not Null||
+|location|String|Non-empty, max 64 chars|Geographic location|Not Null||
+
+### Comment
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Integer|||Primary Key, Auto-increment||
+|timestamp|DateTime|UTC timestamp|When the comment was created|Not Null, Default current time||
+|report_id|Integer|Foreign Key to Report|Related report|Not Null|Foreign Key to Report|
+|user_id|Integer|Foreign Key to User|Comment author|Nullable|Foreign Key to User|
+|text|String|Non-empty, max 128 chars|Comment content|Not Null||
+
+### Upvote
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Integer|||Primary Key, Auto-increment||
+|report_id|Integer|Foreign Key to Report|Voted report|Not Null|Foreign Key to Report|
+|user_id|Integer|Foreign Key to User|Voter|Nullable|Foreign Key to User|
+
+### ApiKey
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Integer|||Primary Key, Auto-increment||
+|user_id|Integer|Foreign Key to User||Not Null|Foreign Key to User|
+|key|String|Max 32 chars|Hashed API key|Unique, Not Null||
+|admin|Boolean|||Default False||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
