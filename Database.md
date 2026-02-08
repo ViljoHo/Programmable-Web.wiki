@@ -127,6 +127,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |admin|Boolean|||Default False||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
+<img width="1035" height="699" alt="pwp-db-relations" src="https://github.com/user-attachments/assets/45b51cc2-07e7-4e47-9dbb-d659aded176e" />
+
 
 ---
 
