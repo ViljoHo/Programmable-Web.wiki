@@ -183,10 +183,7 @@ Small code snippets using ChatGPT and Gemini. ChatGPT was also used to assist cr
 # Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Implementing database|Kasperi Ervasti|3h|
-|Implementing database|Kimmo Leukkunen|3h| 
-|Implementing database|Heikki Sulin|3h|
-|Writing documentation|Viljo Holma|3h|
-|Writing documentation|Kasperi Ervasti|3h|
-|Writing documentation|Kimmo Leukkunen|3h| 
-|Writing documentation|Heikki Sulin|3h|
+|Implementing database and writing documentation|Kasperi Ervasti|6h|
+|Implementing database and writing documentation|Kimmo Leukkunen|6h| 
+|Implementing database and writing documentation|Heikki Sulin|6h|
+|Implementing database and writing documentation|Viljo Holma|3h|
