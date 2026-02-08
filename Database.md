@@ -132,7 +132,8 @@ API keys for users.
 |key|String|Max 32 chars|Hashed API key|Unique, Not Null||
 |admin|Boolean|||Default False||
 
-<img width="1035" height="699" alt="pwp-db-relations" src="https://github.com/user-attachments/assets/45b51cc2-07e7-4e47-9dbb-d659aded176e" />
+<img width="1035" height="699" alt="pwp-db-relations" src="https://github.com/user-attachments/assets/5425afc2-7ee3-4b29-8557-671ef5f72ee4" />
+
 
 
 ---
