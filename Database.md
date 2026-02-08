@@ -132,7 +132,9 @@ API keys for users.
 |key|String|Max 32 chars|Hashed API key|Unique, Not Null||
 |admin|Boolean|||Default False||
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+<img width="1035" height="699" alt="pwp-db-relations" src="https://github.com/user-attachments/assets/5425afc2-7ee3-4b29-8557-671ef5f72ee4" />
+
+
 
 ---
 
