@@ -80,12 +80,14 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 :pencil2: *The table can have the following structure*
 
 ### User
+User in the system who can submit reports, comment on issues, and upvote reports.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|||Primary Key, Auto-increment|Reports, Comments, Upvotes|
 |name|String|Non-empty, max 32 chars|Username|Unique, Not Null||
 
 ### ReportType
+Categories for different types of reports (Pothole, Power Outage, etc.).
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|||Primary Key, Auto-increment|Reports|
@@ -93,6 +95,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |description|String|Max 128 chars||Optional||
 
 ### Report
+Report submitted by a user, containing description, location, and type of issue.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|||Primary Key, Auto-increment|Comments, Upvotes|
@@ -103,6 +106,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |location|String|Non-empty, max 64 chars|Geographic location|Not Null||
 
 ### Comment
+Comment posted by a user on a report.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|||Primary Key, Auto-increment||
@@ -112,6 +116,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |text|String|Non-empty, max 128 chars|Comment content|Not Null||
 
 ### Upvote
+Upvotes on reports by users.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|||Primary Key, Auto-increment||
@@ -119,6 +124,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |user_id|Integer|Foreign Key to User|Voter|Nullable|Foreign Key to User|
 
 ### ApiKey
+API keys for users.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|||Primary Key, Auto-increment||
