@@ -246,9 +246,9 @@ Explain your authentication scheme here. Describe the authentication requirement
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Implementation|Kasperi Ervasti|10.5h| 
-|Implementation|Heikki Sulin|7.5h| 
-|||| 
+|Implementation|Kasperi Ervasti|15.5h| 
+|Implementation|Heikki Sulin|7.5h|
+|Implementation|Viljo Holma|6h| 
 |||| 
 
 
