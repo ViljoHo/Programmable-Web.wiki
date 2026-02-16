@@ -247,7 +247,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Implementation|Kasperi Ervasti|10.5h| 
-|Implementation|Heikki Sulin|2.5h| 
+|Implementation|Heikki Sulin|7.5h| 
 |||| 
 |||| 
 
