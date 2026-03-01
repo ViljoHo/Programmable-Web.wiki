@@ -245,6 +245,16 @@ PUT /api/report-types/<report_type>/: Admin API key required. Report types is a 
 
 DELETE /api/report-types/<report_type>/: Admin API key required. Report types is a list of options users can choose from when creating a report. Only admins can delete them.
 
+PUT /api/reports/<report>/: Admin or report owner API key required.
+
+DELETE /api/reports/<report>/: Admin or report owner API key required.
+
+DELETE /api/comments/<comment:comment>/: Admin or report owner API key required.
+
+GET /api/users/: Admin API key required.
+
+DELETE /api/users/<user>/: Admin or user owner API key required.
+
 
 Plan: API keys will be distributed by a separate account management service outside this API. When a user account is created that service will generate a new key and send it to this API for storage and authentication. Admin keys will be issued manually to trusted organization users.
 
