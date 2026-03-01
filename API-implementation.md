@@ -56,8 +56,15 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|ReportTypeCollection| /api/report-types/|Resource for listing and creating report types.|GET,POST|x|
+|ReportTypeItem| /api/report-types/{report_type_id}/|Resource for editing or deleting a specific report type|PUT, DELETE|x|
+|ReportCollection| /api/reports/?user_id=<user_id>|Resource for listing and creating reports|GET, POST|x|
+|ReportItem| /api/reports/{report_id}/|Resource for getting, editing, and deleting a specific report|GET, PUT, DELETE|x|
+|ReportUpvote| /api/reports/{report_id}/upvote/ |Resource for creating and deleting upvote for a specific report|POST, DELETE|x|
+|CommentCollection| /api/reports/{report_id}/comments/|Resource for creating commment for a specific report|POST|x|
+|CommentItem| /api/comments/{comment_id}/|Resource for deleting a specific comment|DELETE|x|
+|UserCollection| /api/users/|Resource for listing and creating users|GET, POST|x|
+|UserItem| /api/users/{user}/|Resource for delting a specific user|DELETE|x|
 
 ---
 
