@@ -272,7 +272,7 @@ Plan: API keys will be distributed by a separate account management service outs
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Implementation and writing report|Kasperi Ervasti|18.5h| 
-|Implementation|Heikki Sulin|7.5h|
+|Implementation|Heikki Sulin|10.5h|
 |Implementation|Viljo Holma|6h| 
 |||| 
 
