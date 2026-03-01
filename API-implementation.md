@@ -64,7 +64,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |CommentCollection| /api/reports/{report_id}/comments/|Resource for creating commment for a specific report|POST|x|
 |CommentItem| /api/comments/{comment_id}/|Resource for deleting a specific comment|DELETE|x|
 |UserCollection| /api/users/|Resource for listing and creating users|GET, POST|x|
-|UserItem| /api/users/{user}/|Resource for delting a specific user|DELETE|x|
+|UserItem| /api/users/{user_id}/|Resource for delting a specific user|DELETE|x|
 
 ---
 
@@ -248,19 +248,19 @@ GET /api/report-types/: No authentication required. Report types are public data
 
 POST /api/report-types/: Admin API key required. Report types is a list of options users can choose from when creating a report. Only admins can create them.
 
-PUT /api/report-types/<report_type>/: Admin API key required. Report types is a list of options users can choose from when creating a report. Only admins can edit them.
+PUT /api/report-types/{report_type_id}/: Admin API key required. Report types is a list of options users can choose from when creating a report. Only admins can edit them.
 
-DELETE /api/report-types/<report_type>/: Admin API key required. Report types is a list of options users can choose from when creating a report. Only admins can delete them.
+DELETE /api/report-types/{report_type_id}/: Admin API key required. Report types is a list of options users can choose from when creating a report. Only admins can delete them.
 
-PUT /api/reports/<report>/: Admin or report owner API key required.
+PUT /api/reports/{report_id}/: Admin or report owner API key required.
 
-DELETE /api/reports/<report>/: Admin or report owner API key required.
+DELETE /api/reports/{report_id}>/: Admin or report owner API key required.
 
-DELETE /api/comments/<comment:comment>/: Admin or report owner API key required.
+DELETE /api/comments/{comment_id}/: Admin or report owner API key required.
 
 GET /api/users/: Admin API key required.
 
-DELETE /api/users/<user>/: Admin or user owner API key required.
+DELETE /api/users/{user_id}/: Admin or user owner API key required.
 
 
 Plan: API keys will be distributed by a separate account management service outside this API. When a user account is created that service will generate a new key and send it to this API for storage and authentication. Admin keys will be issued manually to trusted organization users.
@@ -280,7 +280,7 @@ Plan: API keys will be distributed by a separate account management service outs
 |:------: |:----------:|:----------------:|
 |Implementation and writing report|Kasperi Ervasti|18.5h| 
 |Implementation|Heikki Sulin|10.5h|
-|Implementation|Viljo Holma|6h| 
-|||| 
+|Implementation and writing report|Viljo Holma|11h| 
+|Implementation|Kimmo Leukkunen|11h| 
 
 
