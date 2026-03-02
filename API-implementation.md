@@ -330,8 +330,8 @@ ChatGPT was used for helping translate some text from Finnish to English.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Implementation and writing report|Kasperi Ervasti|18.5h| 
-|Implementation and writing report|Heikki Sulin|13.5h|
+|Implementation and writing report|Heikki Sulin|14h|
 |Implementation and writing report|Viljo Holma|11h| 
-|Implementation and writing report|Kimmo Leukkunen|13h| 
+|Implementation and writing report|Kimmo Leukkunen|14.5h| 
 
 
