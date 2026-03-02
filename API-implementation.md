@@ -100,6 +100,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 </details>
 
 ---
+
 :pencil2: *You do not need to write anything in this section, just complete the implementation.*
 
 ---
@@ -139,11 +140,12 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
+
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
 
----
-
 The tests mainly focus on HTTP responses, making sure that each request gets the right response. These tests have helped identify various minor issues with our resources, where they would not respond as expected.
+
+---
 
 ## REST conformance
 
