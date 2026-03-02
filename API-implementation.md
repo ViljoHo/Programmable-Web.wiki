@@ -216,6 +216,8 @@ Write a short description of your JSON schemas, including key decision making fo
 
 :pencil2: *Write your text here*
 
+We created JSON schemas for report types, reports, comments and users. Each schema is very close to the database constrains excluding some nullable values since, for example, even if a report can exist without an original poster it should not be posted without one.
+
 ---
 
 ### Caching
