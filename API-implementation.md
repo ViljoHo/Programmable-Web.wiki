@@ -54,7 +54,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
+|  Resource Name       | URL          | Description          | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |ReportTypeCollection| /api/report-types/|Resource for listing and creating report types.|GET,POST|x|
 |ReportTypeItem| /api/report-types/{report_type_id}/|Resource for editing or deleting a specific report type|PUT, DELETE|x|
@@ -64,7 +64,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |CommentCollection| /api/reports/{report_id}/comments/|Resource for creating commment for a specific report|POST|x|
 |CommentItem| /api/comments/{comment_id}/|Resource for deleting a specific comment|DELETE|x|
 |UserCollection| /api/users/|Resource for listing and creating users|GET, POST|x|
-|UserItem| /api/users/{user_id}/|Resource for delting a specific user|DELETE|x|
+|UserItem| /api/users/{user_id}/|Resource for deleting a specific user|DELETE|x|
 
 ---
 
@@ -164,13 +164,13 @@ Explain briefly how your API meets REST principles. Focus specially in presentin
 
 :pencil2: *Write your text here*
 
-Addressability: We have created resources that we believe are needed to manage and get information from our API. Each resource has it's own URI. The different resources were listed above.
+**Addressability:** We have created resources that are needed to manage and get information from our API. The different resources were listed above. As an example, a report can be shared with `/api/reports/{report_id}/` and other users can view the report via this URI.
 
-Uniform interface: All our resources use a combination of GET, PUT, POST and DELETE methods. It is clear which method does what and each method has the same function across different resources. For example, regardless of resource, GET returns a JSON dictionary representation of an object or a list of objects.
+**Uniform interface:** All our resources use a combination of GET, PUT, POST and DELETE methods. It is clear which method does what and each method has the same function across different resources. For example, regardless of resource, GET returns a JSON dictionary representation of an object or a list of objects.
 
-Statelessness: Requests made to the API work based on object ids, not internal states or logic. For example GET requests always respond the same way when done in succession, unless a different request like POST is made.
+**Statelessness:** Requests made to the API work based on object ids, not internal states or logic. For example GET requests always respond the same way when done in succession, unless a different request like POST is made.
 
-Connectedness: The API database has been designed with connections in mind. Connections work with foreign keys, for example each report has a connection to the user that created the report, the user can be found on the report via the user_id foreign key. When a GET request is sent for a report the name of the user is listed in the JSON response.
+**Connectedness:** The API database has been designed with connections in mind. Connections work with foreign keys, for example each report has a connection to the user that created the report, the user can be found on the report via the user_id foreign key. When a GET request is sent for a report the name of the user is listed in the JSON response.
 
 ---
 
@@ -201,7 +201,7 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 :pencil2: *Write your text here*
 
-For each resource that requires an object to be referenced in the URLs we created a converter for. All converters use the id of the object so all references to objects in the URL are object ids. This makes the URLs somewhat cryptic since ids do not hold any information about the object itself unlike for example a name. We created converters for report types, reports, comments and users.
+For each resource that requires an object to be referenced in the URLs we created a converter for. All converters use the ID of the object so all references to objects in the URL are object IDs. This makes the URLs somewhat cryptic since IDs do not hold any information about the object itself unlike for example a name, but it does mean there can be objects with the same name while still having unique URLs. We created converters for report types, reports, comments and users.
 
 ---
 
@@ -220,7 +220,7 @@ Write a short description of your JSON schemas, including key decision making fo
 
 :pencil2: *Write your text here*
 
-We created JSON schemas for report types, reports, comments and users. Each schema is very close to the database constrains excluding some nullable values since, for example, even if a report can exist without an original poster it should not be posted without one.
+We created JSON schemas for report types, reports, comments and users. Each schema is very close to the database constraints excluding some nullable values since, for example, even if a report can exist without an original poster it should not be posted without one.
 
 ---
 
@@ -253,12 +253,13 @@ Explain your authentication scheme here. Describe the authentication requirement
 </details>
 
 ---
+
 :pencil2: *Write your text here*
 
 Authentication is implemented with API keys. A client includes its key in the Issue-Api-Key request header, the server hashes the received value and compares it with the stored hash in the database. The API uses 'require_api_key' for any authenticated user, 'require_admin' for admin-only operations, and 'require_owner_or_admin' for operations that should only be allowed to the creator of a resource or to an admin.
 
-
 User API keys are provided during user creation and admin API keys are generated by the server admins. Admin users are created with a command line Cli-command (create-admin-user).
+
 
 ### ReportTypeCollection:
 
@@ -288,9 +289,9 @@ DELETE /api/reports/{report_id}>/: Admin or report owner API key required. To de
 
 ### ReportUpvote:
 
-POST /api/reports/{report_id}/upvote/:
+POST /api/reports/{report_id}/upvote/: API key required. Upvotes are tied to the user whose API key was used for the POST request.
 
-DELETE /api/reports/{report_id}/upvote/:
+DELETE /api/reports/{report_id}/upvote/: API key required. Users can only delete their own upvotes, as there are no URIs for upvotes.
 
 ### CommentCollection:
 
@@ -319,7 +320,9 @@ Plan: API keys will be distributed by a separate account management service outs
 
 ---
 
-ChatGPT was used for helping translate some text from finnish to english.
+:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+
+ChatGPT was used for helping translate some text from Finnish to English.
 
 ---
 
@@ -329,6 +332,6 @@ ChatGPT was used for helping translate some text from finnish to english.
 |Implementation and writing report|Kasperi Ervasti|18.5h| 
 |Implementation|Heikki Sulin|10.5h|
 |Implementation and writing report|Viljo Holma|11h| 
-|Implementation|Kimmo Leukkunen|11h| 
+|Implementation and writing report|Kimmo Leukkunen|13h| 
 
 
