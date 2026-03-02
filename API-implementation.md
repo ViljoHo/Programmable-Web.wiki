@@ -319,7 +319,7 @@ Plan: API keys will be distributed by a separate account management service outs
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+ChatGPT was used for helping translate some text from finnish to english.
 
 ---
 
