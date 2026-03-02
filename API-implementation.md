@@ -143,6 +143,8 @@ In this section it is your responsibility that your API handles requests correct
 
 ---
 
+The tests mainly focus on HTTP responses, making sure that each request gets the right response. These tests have helped identify various minor issues with our resources, where they would not respond as expected.
+
 ## REST conformance
 
 <details>
