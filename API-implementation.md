@@ -197,6 +197,8 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 :pencil2: *Write your text here*
 
+For each resource that requires an object to be referenced in the URLs we created a converter for. All converters use the id of the object so all references to objects in the URL are object ids. This makes the URLs somewhat cryptic since ids do not hold any information about the object itself unlike for example a name. We created converters for report types, reports, comments and users.
+
 ---
 
 ### Schema Validation
