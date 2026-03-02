@@ -160,6 +160,14 @@ Explain briefly how your API meets REST principles. Focus specially in presentin
 
 :pencil2: *Write your text here*
 
+Addressability: We have created resources that we believe are needed to manage and get information from our API. Each resource has it's own URI. The different resources were listed above.
+
+Uniform interface: All our resources use a combination of GET, PUT, POST and DELETE methods. It is clear which method does what and each method has the same function across different resources. For example, regardless of resource, GET returns a JSON dictionary representation of an object or a list of objects.
+
+Statelessness: Requests made to the API work based on object ids, not internal states or logic. For example GET requests always respond the same way when done in succession, unless a different request like POST is made.
+
+Connectedness: The API database has been designed with connections in mind. Connections work with foreign keys, for example each report has a connection to the user that created the report, the user can be found on the report via the user_id foreign key. When a GET request is sent for a report the name of the user is listed in the JSON response.
+
 ---
 
 ## Extras
