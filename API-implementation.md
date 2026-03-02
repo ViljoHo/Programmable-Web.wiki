@@ -270,27 +270,41 @@ DELETE /api/report-types/{report_type_id}/: Admin API key required. Report types
 
 ### ReportCollection:
 
+GET /api/reports/: No API key required. Reports are publicly available information.
+
+POST /api/reports/: API key required. A report has an author (user) which is connected to a key.
+
 ### ReportItem:
 
-PUT /api/reports/{report_id}/: Admin or report owner API key required.
+GET /api/reports/{report_id}/: No API key required. Reports are publicly available information.
 
-DELETE /api/reports/{report_id}>/: Admin or report owner API key required.
+PUT /api/reports/{report_id}/: Admin or report owner API key required. To edit a report you must be the original poster or an admin.
+
+DELETE /api/reports/{report_id}>/: Admin or report owner API key required. To delete a report you must be the original poster or an admin
 
 ### ReportUpvote:
 
+POST /api/reports/{report_id}/upvote/:
+
+DELETE /api/reports/{report_id}/upvote/:
+
 ### CommentCollection:
+
+POST /api/reports/{report_id}/comments/: API key required. A comment must have an original poster (user), which is connected to a key.
 
 ### CommentItem:
 
-DELETE /api/comments/{comment_id}/: Admin or report owner API key required.
+DELETE /api/comments/{comment_id}/: Admin or comment owner API key required. Must be the original poster (user) or an admin to delete a comment.
 
 ### UserCollection:
 
-GET /api/users/: Admin API key required.
+GET /api/users/: Admin API key required. List of all users doesn't need to be publicly available.
+
+POST /api/users/: No API key required. Anyone should be able to create a user for themselves.
 
 ### UserItem:
 
-DELETE /api/users/{user_id}/: Admin or user owner API key required.
+DELETE /api/users/{user_id}/: Admin or user owner API key required. Only an admin or the owner of a user should be able to delete.
 
 
 Plan: API keys will be distributed by a separate account management service outside this API. When a user account is created that service will generate a new key and send it to this API for storage and authentication. Admin keys will be issued manually to trusted organization users.
