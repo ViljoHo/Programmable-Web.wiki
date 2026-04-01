@@ -166,5 +166,5 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |:------: |:----------:|:----------------:|
 |Implement API documentation|Kasperi Ervasti|2h| 
 |Fix statelessness|Kimmo Leukkunen|2h| 
-|||| 
+|Fix statelessness|Heikki Sulin|2h| 
 |||| 
