@@ -68,7 +68,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>Put the link to your API documentation here</em>
+*[API Documentation](https://projects.issueapi.viljoholma.fi/apidocs/)*
 
 
 ---
@@ -97,6 +97,8 @@ You must provide an architecture diagram of the system ready for production depl
 
 <img width="858" height="451" alt="Issueapi-deployment drawio" src="https://github.com/user-attachments/assets/5e3d08c1-9d29-4460-b108-41506ba7599f" />
 
+<strong>Note:</strong> The reason why also Nginx is containerized (vs. Ex3) is simply to make it easier to use our personal server for other projects as well.
+
 
 ---
 
@@ -116,7 +118,14 @@ List all components you are using and a description of the role and functionalit
 
 ---
 
-:pencil2: *Add your text here*
+|  Component       | Description          | Alternatives          |
+|:-------------------: | :------------: | :--------------------:|
+|Docker/Docker compose|Containerize components and for running the api/whole system. <br> With docker compose multiple containers are easier to launch.|Kubernetes, (Supervisor)|
+|Nginx|Reverse proxy and web server that handles incoming traffic.|Apache|
+|Gunicorn|WSGI server that tranlates requests to Python application.|Waitress|
+|Certbot|Automated tool for fetching and renewing Let's Encrypt certificates.|ZeroSSL|
+|Github actions|Simple CI/CD pipeline for linting, testing and deploying the source code.|Jenkins|
+
 
 ---
 
@@ -157,8 +166,8 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 # Use of AI
 
 ---
-
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+ 
+Google gemini was used for grammar checks and to assis with configuration tasks, such as setting up certbot. Also, part of the documentation files were generated after we did initial setup and created one example manually.
 
 ---
 
