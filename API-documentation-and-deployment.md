@@ -177,4 +177,4 @@ Google gemini was used for grammar checks and to assis with configuration tasks,
 |Implement API documentation|Kasperi Ervasti|2.5h| 
 |Fix statelessness|Kimmo Leukkunen|2h| 
 |Fix statelessness|Heikki Sulin|2h| 
-|||| 
+|Implement API documentation, Deploy, Write wiki|Viljo Holma|13h| 
