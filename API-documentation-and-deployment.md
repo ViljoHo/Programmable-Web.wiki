@@ -95,7 +95,8 @@ You must provide an architecture diagram of the system ready for production depl
 
 ---
 
-:pencil2: *Add your diagram here*
+<img width="858" height="451" alt="Issueapi-deployment drawio" src="https://github.com/user-attachments/assets/5e3d08c1-9d29-4460-b108-41506ba7599f" />
+
 
 ---
 
