@@ -248,8 +248,8 @@ Provide a diagram that shows how the service communicates with other parts in th
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Implementation and planning|Heikki Sulin|4.5h| 
+|Implement auxiliary service|Kimmo Leukkunen|4.5h| 
 |||| 
 |||| 
 |||| 
