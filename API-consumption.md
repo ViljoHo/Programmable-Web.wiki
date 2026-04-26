@@ -59,7 +59,14 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+The client application is a web-based UI where people can browser, submit and manage reports about local issues. The goal of the application is to provide a simple webpage for users to fill out reports and to display a feed of community issues so users can see and interact with (upvote and comment) what others have reported.
+
+Users would like to use this application because it gives an accessible webpage to see different community issues and report new problems without needing any technical knowledge. Users can easily vote on issues or add comments directly from the browser to get things fixed faster.
+
+The client application uses the RESTful (issue) API to save and load its information. The client uses the API to:
+- Authenticate: Log users into the web interface or register new accounts
+- Load information: Get the list of reports, categories, comments, and upvotes to display them on the screen.
+- Save information: Send the new reports, comments, and upvotes that users create on the webpage to be saved in the API
 
 ---
 
@@ -102,6 +109,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 ---
 
 :pencil2: *Add your diagrams here*
+[Add link to gui layout pdf here]**(Will be added soon)**
 
 ---
 
@@ -114,6 +122,8 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 <bloquote>
 Draw the screen workflow of your client (show the possible screens that you can access from one specific screen, that is a hierarchy of screens)
+
+[Add link to workflow diagram here]**(Will be added soon)**
 
 </bloquote>
 
@@ -241,7 +251,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+Gemini was used to help with grammar in Wiki.
 
 ---
 
@@ -250,6 +260,6 @@ Provide a diagram that shows how the service communicates with other parts in th
 |:------: |:----------:|:----------------:|
 |Implementation and planning|Heikki Sulin|7h| 
 |Implement auxiliary service|Kimmo Leukkunen|7h| 
-|||| 
+|Planning and writing wiki|Kasperi Ervasti|5h| 
 |||| 
 |||| 
