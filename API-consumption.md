@@ -260,6 +260,6 @@ Gemini was used to help with grammar in Wiki.
 |:------: |:----------:|:----------------:|
 |Implementation and planning|Heikki Sulin|7h| 
 |Implement auxiliary service|Kimmo Leukkunen|7h| 
-|Planning and writing wiki|Kasperi Ervasti|5h| 
+|Planning, implementation fixes and writing wiki|Kasperi Ervasti|8h| 
 |||| 
 |||| 
