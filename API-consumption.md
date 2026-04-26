@@ -258,8 +258,8 @@ Gemini was used to help with grammar in Wiki.
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Implementation and planning|Heikki Sulin|7h| 
-|Implement auxiliary service|Kimmo Leukkunen|7h| 
+|Implementation and planning|Heikki Sulin|10h| 
+|Implement auxiliary service|Kimmo Leukkunen|10h| 
 |Planning, implementation fixes and writing wiki|Kasperi Ervasti|8h| 
 |||| 
 |||| 
