@@ -113,7 +113,7 @@ Comment posted by a user on a report.
 |timestamp|DateTime|UTC timestamp|When the comment was created|Not Null, Default current time||
 |report_id|Integer|Foreign Key to Report|Related report|Not Null|Foreign Key to Report|
 |user_id|Integer|Foreign Key to User|Comment author|Nullable|Foreign Key to User|
-|text|String|Non-empty, max 128 chars|Comment content|Not Null||
+|text|String|Non-empty, max 64 chars|Comment content|Not Null||
 
 ### Upvote
 Upvotes on reports by users.
