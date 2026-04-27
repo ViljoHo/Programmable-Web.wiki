@@ -67,6 +67,7 @@ The client application uses the RESTful (issue) API to save and load its informa
 - Authenticate: Log users into the web interface or register new accounts
 - Load information: Get the list of reports, categories, comments, and upvotes to display them on the screen.
 - Save information: Send the new reports, comments, and upvotes that users create on the webpage to be saved in the API
+- Edit information: Users can edit their own reports, remove upvotes or their comments.
 
 ---
 
@@ -86,8 +87,25 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ---
 
+**1. Authenticate**
+-   Log in:  (`GET /api/users/<user>/`)
+-   Register account: (`POST /api/users/`)
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
+**2. Load information**
+-   Display reports:  (`GET /api/reports/`),  (`GET /api/reports/<report>/`)
+-   Display categories:  (`GET /api/report-types/`)
+-   Display comments:  (`GET /api/reports/<report>/`)
+-   Display upvotes:  (`GET /api/reports/<report>/`)
+
+**3. Save information**
+-   Save new report:  (`POST /api/reports/`)
+-   Save new comment:  (`POST /api/reports/<report>/comments/`)
+-   Save upvote:  (`POST /api/reports/<report>/upvote/<user>/`)
+
+**4. Edit information**
+-   Edit own report:  (`PUT /api/reports/<report>/`)
+-   Remove comment:  (`DELETE /api/comments/<comment>/`)
+-   Remove upvote:  (`DELETE /api/reports/<report>/upvote/<user>/`)
 
 ---
 
