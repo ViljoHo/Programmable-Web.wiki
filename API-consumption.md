@@ -205,10 +205,9 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Write your description here*
+Our auxiliary service calculates an urgency score for each report which represents how urgent each issue report is. The service is implemented as a gRPC server. Each time a new report is posted to the main issue server, the main server calls a function on the RPC server with the reports as a parameter. The main calculation is done on the RPC server and when the calculations are done the new urgency scores are sent back to the main server, which the main server then updates in the database. The urgency score is calculated based on the timestamp, comment count and upvote count of the report.
 
 ---
-
 ### Functional requirements
 
 <details>
@@ -225,7 +224,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil2: *Put your diagram here*
+<img width="520" height="361" alt="soffice bin_MDcfkZRZBk" src="https://github.com/user-attachments/assets/a18c18c5-d37f-483a-8211-ae6b7a4ecc61" />
 
 ---
 ## Auxiliary service implementation
