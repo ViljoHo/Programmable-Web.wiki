@@ -86,6 +86,8 @@ Provide a use case diagram of your application. For each case, specify which is 
 </details>
 
 ---
+<img width="297" height="776" alt="use-cases-diagram" src="https://github.com/user-attachments/assets/5a364cb4-1062-4883-b81a-0e5b842ccf1f" />
+
 
 **1. Authenticate**
 -   Log in:  (`GET /api/users/<user>/`)
@@ -125,9 +127,8 @@ Draw a diagram of the client layout. Students can use any software they want to 
 </details>
 
 ---
+[Issue-Client-GUI-layout-v3.pdf](https://github.com/user-attachments/files/27135051/Issue-Client-GUI-layout-v3.pdf)
 
-:pencil2: *Add your diagrams here*
-[Add link to gui layout pdf here]**(Will be added soon)**
 
 ---
 
@@ -141,15 +142,13 @@ Draw a diagram of the client layout. Students can use any software they want to 
 <bloquote>
 Draw the screen workflow of your client (show the possible screens that you can access from one specific screen, that is a hierarchy of screens)
 
-[Add link to workflow diagram here]**(Will be added soon)**
-
 </bloquote>
 
 </details>
 
 ---
 
-:pencil2: *Add your diagrams here*
+<img width="481" height="336" alt="screen-workflow" src="https://github.com/user-attachments/assets/50d2a85b-6867-4434-9706-9eb97035b808" />
 
 ## Client implementation
 
