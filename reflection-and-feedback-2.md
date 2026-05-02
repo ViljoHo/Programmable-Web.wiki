@@ -45,9 +45,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 ## Student name
 ---
 
-
-
-:pencil2: *Write the name of the student that wrote this section*
+Kasperi Ervasti
 
 ---
 ## Future Work
@@ -65,9 +63,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
-
-
-:pencil2: *Write here your text*
+I would improve the API by adding geolocation data to the reports like longitude and latitude, instead of just a location name, and the possibility to add images to reports. This would allow for more precise filtering and searching of reports, and provide more information to the user. I would improve the client application by adding a map view to display the reports on a map based on the geolocation data and also show the images in the reports.
 
 ---
 
@@ -86,8 +82,7 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-
-:pencil2: *Write here your text*
+I would have planned the project better. Sometimes our plan was not fully thought out which forced us to do some unnecessary refactoring. For example, our API endpoints were not well defined at the beginning.
 
 ---
 
@@ -108,7 +103,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+The API design was something we somewhat "struggled" with. The REST principles were not as clear to us at the beginning as they maybe should have been. The actual implementation of the API was not difficult, but some of the previously mentioned design choices took some time to get right. The easiest part was to implement the API endpoints once the design was clear.
 
 ---
 
@@ -128,7 +123,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+Exercise 4 on Lovelace was annoying since it forced us to wait for manual response to our email requesting the encrypted file. The previous exercises did not really have this issue so this came as a surprise. The deadline for that exercise was misleading since completing it required waiting for an arbitrary amount of time (waiting for the email and also waiting for response in the last question that could take up to 2 hours).
 
 ---
 
