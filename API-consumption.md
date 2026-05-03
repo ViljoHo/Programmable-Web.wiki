@@ -268,6 +268,8 @@ Provide a diagram that shows how the service communicates with other parts in th
 ---
 
 Gemini was used to help with grammar in Wiki.
+Antigravity was used to add styles to the client based on the design pdf file.
+Also Antigravity was used to add code documentation to client.
 
 ---
 
@@ -277,5 +279,5 @@ Gemini was used to help with grammar in Wiki.
 |Implementation and planning of auxiliary service|Heikki Sulin|10h| 
 |Design and implement auxiliary service, small fixes, wiki|Kimmo Leukkunen|10h| 
 |Planning, implementation fixes and writing wiki|Kasperi Ervasti|9h| 
-|||| 
+|Planning, implementation and deploying of the client|Viljo Holma|26h| 
 |||| 
